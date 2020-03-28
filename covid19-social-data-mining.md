@@ -12,7 +12,7 @@
 
 (f) find availability of testing kits and other critical equipments
 
-(g) create outbreak feature set (location, daily moving average,  season) against historical data and predic outbreak for a given location
+(g) create outbreak feature set (location, daily moving average,  season) against historical data and predict  outbreak for a given location
 
 (h) alert on reaching threshold of outbreak feeds
 
