@@ -62,14 +62,18 @@ Either directly specify the  covid19QueryTerms or specify different hashtags [#c
 >
 > def TweetBatchCollector():
 >     api = setup_twitter()
+>
 >     if not os.path.exists('data_recent'):
 >         os.makedirs('covid19Terms')
+>
 >     for queryTerm in queryTermList:
 >         filepath = 'covid19Terms/{}.json'.format(queryTerm)
 >         mode = 'a'
+>
 >         if not os.path.exists(filepath):
 >             print(filepath)
 >             mode = 'w'
+>
 >             with open(filepath, mode) as f:
 >                 i = 0
 >                 for tweet in limit_handled(tweepy.Cursor(api.search, q=query, lang='en', result_type='recent').items()):
