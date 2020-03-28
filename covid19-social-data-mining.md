@@ -1,4 +1,24 @@
-## # **Define Search Terms and identify Datasource**
+# Hackathon Ideas for covid19 social data mining
+
+(a) find what kind of symptoms are showing up and collect symptom data
+
+(b) find outbreak in new areas and drill down data by location
+
+(c) check if someone is asking for covid-19 help
+
+(d) analyze user sentiment and spread of anxiety
+
+(e) extract geocode and real-time map of users
+
+(f) find availability of testing kits and other critical equipments
+
+(g) create outbreak feature set (location, daily moving average,  season) against historical data and predic outbreak for a given location
+
+(h) alert on reaching threshold of outbreak feeds
+
+(i) extract positive and uplifiting news on improvement of situation 
+
+# **Define Search Terms and identify Datasource**
 ## Covid-19 outbreak terms
 SARS-CoV-2  ,  Coronavirus  ,  COVID-19  ,   Quarantine  , self-isolating  , Stay at Home , Shelter in Place , Middle East Respiratory Syndrome , MERS-CoV , Severe Acute Respiratory Syndrome , SARS-CoV , community Spread , Public health emergency , outbreak , Epidemic , Droplet transmission , Home isolation , Viral shedding, novel coronavirus, Symptomatic
 
