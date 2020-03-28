@@ -45,16 +45,19 @@ For example,
 ----------------------------------------------------------------------------------------------------------------
 
 Either directly specify the  covid19QueryTerms or specify different hashtags [#covid19]
+>
 > tweetsStream = tweepy.Stream(auth = auth1, listener=TweetStreamListener())
 > tweetsStream.filter(track=covid19QueryTerms)
-
+>
 ---------------------------------------------------------------------------------------------------------------
 >
 > If someone running Collab Editor, then run this script in console so that collabpro doesn't time out
+>
 > function ClickConnect(){
->   console.log("Working"); 
->   document.querySelector("colab-toolbar-button#connect-scrollbar").click() 
+>    console.log("Working"); 
+>    document.querySelector("colab-toolbar-button#connect-scrollbar").click() 
 > }
+>
 > setInterval(ClickConnect,60000)
 >
 ---------------------------------------------------------------------------------------------------------------
