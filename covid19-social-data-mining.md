@@ -33,7 +33,7 @@ For example,
 >         except BaseException as e:
 >             print("Error on_data: %s" % str(e))
 >             return True
-
+>
 >     def on_error(self, status_code):
 >         print(status_code)
 >         if status_code == 420:
@@ -47,8 +47,8 @@ tweetsStream.filter(track=covid19QueryTerms)
 ---------------------------------------------------------------------------------------------------------------
 > If someone running Collab Editor, then run this script in console so that collabpro doesn't time out
 > function ClickConnect(){
-> console.log("Working"); 
-> document.querySelector("colab-toolbar-button#connect-scrollbar").click() 
+>   console.log("Working"); 
+>   document.querySelector("colab-toolbar-button#connect-scrollbar").click() 
 > }
 > setInterval(ClickConnect,60000)
 
