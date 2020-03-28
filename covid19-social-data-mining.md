@@ -19,7 +19,9 @@ For example,
 (A) We can tap into the live tweeter feed and create a localtion-aware time-series based on above categories of terms
 
 ---------------------------------------------------
+>
 > class TweetStreamListener(tweepy.StreamListener):
+>
 >     def on_status(self, status):
 >         try:
 >             json4 = convertTweetToJson4(status._json)
@@ -30,6 +32,7 @@ For example,
 >                     f.write(json4)
 >                     f.write("\n")
 >                     return True
+>
 >         except BaseException as e:
 >             print("Error on_data: %s" % str(e))
 >             return True
@@ -38,6 +41,7 @@ For example,
 >         print(status_code)
 >         if status_code == 420:
 >             return False
+>
 ----------------------------------------------------------------------------------------------------------------
 
 Either directly specify the  covid19QueryTerms or specify different hashtags [#covid19]
@@ -54,7 +58,7 @@ tweetsStream.filter(track=covid19QueryTerms)
 
 ---------------------------------------------------------------------------------------------------------------
 (B) Another way is to collect data in batches and wait for rate limits
-
+>
 > def TweetBatchCollector():
 >     api = setup_twitter()
 >     if not os.path.exists('data_recent'):
@@ -77,9 +81,9 @@ We can apply cosine similarity between covidTerm and tweetText to find best matc
 # **Transform Dataset**
 ------------------
 ## Find Geo-Locations
-str(tweet['coordinates'][tweet['coordinates'].keys()[1]][1]) + ", " + str(tweet['coordinates'][tweet['coordinates'].keys()[1]][0])
-str(tweet['place']['full_name'] + ", " + tweet['place']['country'])
-tweet['user']['location']
+> str(tweet['coordinates'][tweet['coordinates'].keys()[1]][1]) + ", " + str(tweet['coordinates']>[tweet['coordinates'].keys()[1]][0])
+> str(tweet['place']['full_name'] + ", " + tweet['place']['country'])
+> tweet['user']['location']
 
 Ref: http://www.mikaelbrunila.fi/2017/03/27/scraping-extracting-mapping-geodata-twitter/
 
