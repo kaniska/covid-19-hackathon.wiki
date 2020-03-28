@@ -45,17 +45,18 @@ For example,
 ----------------------------------------------------------------------------------------------------------------
 
 Either directly specify the  covid19QueryTerms or specify different hashtags [#covid19]
-tweetsStream = tweepy.Stream(auth = auth1, listener=TweetStreamListener())
-tweetsStream.filter(track=covid19QueryTerms)
+> tweetsStream = tweepy.Stream(auth = auth1, listener=TweetStreamListener())
+> tweetsStream.filter(track=covid19QueryTerms)
 
 ---------------------------------------------------------------------------------------------------------------
+>
 > If someone running Collab Editor, then run this script in console so that collabpro doesn't time out
 > function ClickConnect(){
 >   console.log("Working"); 
 >   document.querySelector("colab-toolbar-button#connect-scrollbar").click() 
 > }
 > setInterval(ClickConnect,60000)
-
+>
 ---------------------------------------------------------------------------------------------------------------
 (B) Another way is to collect data in batches and wait for rate limits
 >
@@ -74,6 +75,7 @@ tweetsStream.filter(track=covid19QueryTerms)
 >                 for tweet in limit_handled(tweepy.Cursor(api.search, q=query, lang='en', result_type='recent').items()):
 >                     f.write(json.dumps(tweet._json))
 >                     f.write('\n')
+>
 ------------------------------------------------------------------------
 
 We can apply cosine similarity between covidTerm and tweetText to find best matches
@@ -81,10 +83,11 @@ We can apply cosine similarity between covidTerm and tweetText to find best matc
 # **Transform Dataset**
 ------------------
 ## Find Geo-Locations
+>
 > str(tweet['coordinates'][tweet['coordinates'].keys()[1]][1]) + ", " + str(tweet['coordinates']>[tweet['coordinates'].keys()[1]][0])
 > str(tweet['place']['full_name'] + ", " + tweet['place']['country'])
 > tweet['user']['location']
-
+>
 Ref: http://www.mikaelbrunila.fi/2017/03/27/scraping-extracting-mapping-geodata-twitter/
 
 # Analyze Dataset
