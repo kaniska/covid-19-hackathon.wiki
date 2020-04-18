@@ -38,6 +38,7 @@ For example,
  
 (A) We can tap into the live tweeter feed and create a localtion-aware time-series based on above categories of terms
 
+Sample code: StreamingSocialNetworkMining.ipynb
 ---------------------------------------------------
 >
 > class TweetStreamListener(tweepy.StreamListener):
@@ -124,6 +125,11 @@ Ref: http://www.mikaelbrunila.fi/2017/03/27/scraping-extracting-mapping-geodata-
 
 # Featurize Dataset
 -----------------
+Here goes the sample code to featurize and develop a very basic prediction model
+SampleDiseaseOutbreakPrediction.ipynb
+SampleDiseaseOutbreakTraining.ipynb
+
+** Note above 2 notebooks are just to provide ideas regarding building very basic ML features and models 
 
 # Apply Machine Learning Models
 ---
