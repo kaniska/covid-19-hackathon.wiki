@@ -1,58 +1,58 @@
 # <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.6vxyhgy3w1w1"><span style="font-weight: 400;">Covid19 Research Projects, Tools , Usecases and Scope of Innovations</span></a>
 
-## <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.m55v6vf8b5uz"><span style="font-weight: 400;">Current epidemiological forecasting models</span></a>
+* ## <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.m55v6vf8b5uz"><span style="font-weight: 400;">Current epidemiological forecasting models</span></a>
 
-### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.ghbyav2thc2p"><span style="font-weight: 400;">EpidemicForecasting.org</span></a>
+** ### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.ghbyav2thc2p"><span style="font-weight: 400;">EpidemicForecasting.org</span></a>
 
-### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.mn69ta7thkxr"><span style="font-weight: 400;">Example of how effective reproduction number can be controlled</span></a>
+** ### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.mn69ta7thkxr"><span style="font-weight: 400;">Example of how effective reproduction number can be controlled</span></a>
 
-### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.kep8phe5ik1o"><span style="font-weight: 400;">Detailed Analysis: Modeling the Outbreaks and the Effects of Interventions</span></a>
+** ### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.kep8phe5ik1o"><span style="font-weight: 400;">Detailed Analysis: Modeling the Outbreaks and the Effects of Interventions</span></a>
 
-### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.mnehg3gdhhom"><span style="font-weight: 400;">High Level overview of Different types of Epidemic Models</span></a>
+** ### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.mnehg3gdhhom"><span style="font-weight: 400;">High Level overview of Different types of Epidemic Models</span></a>
 
-### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.9ek0gxevmti8"><span style="font-weight: 400;">Epidemic Calculators</span></a>
+** ### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.9ek0gxevmti8"><span style="font-weight: 400;">Epidemic Calculators</span></a>
 
-### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.vrh3nu55k4ue"><span style="font-weight: 400;">The Simple Version (SEIR) by Dr. Alison Hill</span></a>
+** ### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.vrh3nu55k4ue"><span style="font-weight: 400;">The Simple Version (SEIR) by Dr. Alison Hill</span></a>
 
-### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.hyz127e3bbl7"><span style="font-weight: 400;">Model developed by New England Complex Systems Institute</span></a>
+** ### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.hyz127e3bbl7"><span style="font-weight: 400;">Model developed by New England Complex Systems Institute</span></a>
 
-### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.9ko7h43v62ub"><span style="font-weight: 400;">Advanced Model - DELPHI</span></a>
+** ### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.9ko7h43v62ub"><span style="font-weight: 400;">Advanced Model - DELPHI</span></a>
 
-### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.mq4eo8rzx5dj"><span style="font-weight: 400;">Ensemble Forecast Model</span></a>
+** ### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.mq4eo8rzx5dj"><span style="font-weight: 400;">Ensemble Forecast Model</span></a>
 
-### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.vlj0pag6kg7c"><span style="font-weight: 400;">NON-PHARMACEUTICAL INTERVENTIONS (NPI) INTERACTIVE DASHBOARD</span></a>
+** ### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.vlj0pag6kg7c"><span style="font-weight: 400;">NON-PHARMACEUTICAL INTERVENTIONS (NPI) INTERACTIVE DASHBOARD</span></a>
 
-### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.cu4escib2814"><span style="font-weight: 400;">Long-Term Intervention Strategies for COVID-19</span></a>
+** ### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.cu4escib2814"><span style="font-weight: 400;">Long-Term Intervention Strategies for COVID-19</span></a>
 
-### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.4qumbbhb98rn"><span style="font-weight: 400;">IHME Model - current curve flattening prediction used by different states</span></a>
+** ### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.4qumbbhb98rn"><span style="font-weight: 400;">IHME Model - current curve flattening prediction used by different states</span></a>
 
-### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.kzlsbfv4h1dw"><span style="font-weight: 400;">Proposal of a more accurate Model by University of Texas</span></a>
+** ### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.kzlsbfv4h1dw"><span style="font-weight: 400;">Proposal of a more accurate Model by University of Texas</span></a>
 
-### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.mxwdgblug8qc"><span style="font-weight: 400;">NY - Daily Case Estimates and Hospital Critical Care beds availability</span></a>
+** ### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.mxwdgblug8qc"><span style="font-weight: 400;">NY - Daily Case Estimates and Hospital Critical Care beds availability</span></a>
 
-### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.vj7prp297569"><span style="font-weight: 400;">Bay Area localized analysis - Gompertz vs Logistic</span></a>
+** ### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.vj7prp297569"><span style="font-weight: 400;">Bay Area localized analysis - Gompertz vs Logistic</span></a>
 
-### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.xp8w21qqes95"><span style="font-weight: 400;">Infectiousness and Interventions based Model by Oxford</span></a>
+** ### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.xp8w21qqes95"><span style="font-weight: 400;">Infectiousness and Interventions based Model by Oxford</span></a>
 
-### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.7i2jh2kmumvs"><span style="font-weight: 400;">Covid19 Analysis in City of Austin - a great read</span></a>
+** ### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.7i2jh2kmumvs"><span style="font-weight: 400;">Covid19 Analysis in City of Austin - a great read</span></a>
 
-### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.7nqsw6aez7zj"><span style="font-weight: 400;">Tracking Covid19 spread in India</span></a>
+** ### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.7nqsw6aez7zj"><span style="font-weight: 400;">Tracking Covid19 spread in India</span></a>
 
-### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.lk59e7ooc8el"><span style="font-weight: 400;">Epiforecasts.io - tracking Rt</span></a>
+** ### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.lk59e7ooc8el"><span style="font-weight: 400;">Epiforecasts.io - tracking Rt</span></a>
 
-### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.cmluntpknmdw"><span style="font-weight: 400;">Tibco spotfire - great data-driven app for tracking Rt Estimates</span></a>
+** ### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.cmluntpknmdw"><span style="font-weight: 400;">Tibco spotfire - great data-driven app for tracking Rt Estimates</span></a>
 
-### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.c6c1bav51lbf"><span style="font-weight: 400;">CDC COVID-19 influenza-like illness (ILI) Forecasting Project</span></a>
+** ### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.c6c1bav51lbf"><span style="font-weight: 400;">CDC COVID-19 influenza-like illness (ILI) Forecasting Project</span></a>
 
-### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.wt0tzvof04hw"><span style="font-weight: 400;">Global Forecasting methods used in Kaggle Competitions</span></a>
+** ### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.wt0tzvof04hw"><span style="font-weight: 400;">Global Forecasting methods used in Kaggle Competitions</span></a>
 
-### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.stf1b57vfxp3"><span style="font-weight: 400;">Analyze all the forecast charts with a grain of salt</span></a>
+** ### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.stf1b57vfxp3"><span style="font-weight: 400;">Analyze all the forecast charts with a grain of salt</span></a>
 
-### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.z85kpnr233ea"><span style="font-weight: 400;">Fatality Rate Estimation Algorithms</span></a>
+** ### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.z85kpnr233ea"><span style="font-weight: 400;">Fatality Rate Estimation Algorithms</span></a>
 
-### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.cfsuoeunyloa"><span style="font-weight: 400;">Advance Model Tuning - Using a delay-adjusted case fatality ratio to estimate under-reporting</span></a>
+** ### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.cfsuoeunyloa"><span style="font-weight: 400;">Advance Model Tuning - Using a delay-adjusted case fatality ratio to estimate under-reporting</span></a>
 
-### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.f73jttv954qa"><span style="font-weight: 400;">Project the transmission dynamics of SARS-CoV-2 through the post-pandemic period</span></a>
+** ### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.f73jttv954qa"><span style="font-weight: 400;">Project the transmission dynamics of SARS-CoV-2 through the post-pandemic period</span></a>
 
 ## <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.4n8f98cnog84"><span style="font-weight: 400;">How to predict hospitalization capacity , ICU and Acute care bed demand and analyze the effects ?</span></a>
 
