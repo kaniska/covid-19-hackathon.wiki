@@ -54,6 +54,8 @@
 
 * ### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.f73jttv954qa"><span style="font-weight: 400;">Project the transmission dynamics of SARS-CoV-2 through the post-pandemic period</span></a>
 
+***
+
 ## <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.4n8f98cnog84"><span style="font-weight: 400;">How to predict hospitalization capacity , ICU and Acute care bed demand and analyze the effects ?</span></a>
 
 * ### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.vv8vzwha67t5"><span style="font-weight: 400;">Estimate ICU and Acute Care bed demand for COVID-19 patients</span></a>
@@ -64,11 +66,11 @@
 
 * ### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.nnvxutrqir4o"><span style="font-weight: 400;">COVID-19 National Response Portal</span></a>
 
+***
+
 ## <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.84069wds7wu7"><span style="font-weight: 400;">How are we leveraging EHR data for covid19 ?</span></a>
 
 ### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.8zrgajbusyn"><span style="font-weight: 400;">Clinical Characterization of COVID-19 by EHR</span></a>
-
-## <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.phwa537sjt97"><span style="font-weight: 400;">How to find if Covid19 has any connection with weather data ?</span></a>
 
 ## <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.5cuxmvrhvd0a"><span style="font-weight: 400;">How to track pathogen evolution ?</span></a>
 
@@ -90,15 +92,21 @@
 
 * ### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.lenwf8zif0zg"><span style="font-weight: 400;">University of Oxford - Effective Configurations of a Digital Contact Tracing App</span></a>
 
-### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.nxq7vdddrg8z"><span style="font-weight: 400;">How to quantify the risk and cost of such active monitoring for infectious diseases ?</span></a>
+* ### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.nxq7vdddrg8z"><span style="font-weight: 400;">How to quantify the risk and cost of such active monitoring for infectious diseases ?</span></a>
 
 * ### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.bj4laxp36epu"><span style="font-weight: 400;">Estimating the severity of coronavirus disease</span></a>
+
+***
+
+## <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.phwa537sjt97"><span style="font-weight: 400;">How to find if Covid19 has any connection with weather data ?</span></a>
 
 ## <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.l6vfmggouru4"><span style="font-weight: 400;">How to get PPE and Other Supplies from Non-Traditional Suppliers Offering ?</span></a>
 
 ## <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.nh669qfz9m3c"><span style="font-weight: 400;">How to keep track of health conditions and travel history through a single app ?</span></a>
 
 ## <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.muwtpdt0e6uh"><span style="font-weight: 400;">What’s the Impact of international travel and border control measures ?</span></a>
+
+***
 
 ## <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.o513kaqatuqf"><span style="font-weight: 400;">What are the best Covid19 Visualizations ?</span></a>
 
@@ -124,9 +132,13 @@
 
 * ### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.uorburoravdz"><span style="font-weight: 400;">History of Pandemic</span></a>
 
+***
+
 ## <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.t0lnw89zob3j"><span style="font-weight: 400;">How to build better metadata for  COVID-19 research ?</span></a>
 
 ## <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.op1xkttctx4q"><span style="font-weight: 400;">How to detect disinformation ?</span></a>
+
+***
 
 ## <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.68af7xq4zuvq"><span style="font-weight: 400;">How does an Online Virtual Care system work ?</span></a>
 
@@ -135,6 +147,8 @@
 ## <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.inl7yfetozet"><span style="font-weight: 400;">How to protect senior living centers from Covid19 outbreak ?</span></a>
 
 * ### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.h2i0ezpvpyqr"><span style="font-weight: 400;">Real-time situation of Long term Care centers</span></a>
+
+***
 
 ## <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.dtfulbqepwr1"><span style="font-weight: 400;">How can we create a Covid19 ChatBot ?</span></a>
 
