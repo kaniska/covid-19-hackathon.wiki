@@ -71,9 +71,9 @@
 ## <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.84069wds7wu7"><span style="font-weight: 400;">How are we leveraging EHR data for covid19 ?</span></a>
 
 ### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.8zrgajbusyn"><span style="font-weight: 400;">Clinical Characterization of COVID-19 by EHR</span></a>
-
+***
 ## <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.5cuxmvrhvd0a"><span style="font-weight: 400;">How to track pathogen evolution ?</span></a>
-
+***
 ## <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.zhzfj6qdr9jm"><span style="font-weight: 400;">How to find the drug candidates for Covid-19 ?</span></a>
 
 * ### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.u00ntk1nct0n"><span style="font-weight: 400;">Molecular Biology and Drugs data analysis using IBM Watson</span></a>
@@ -83,7 +83,7 @@
 * ### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.8d3tymyjt98g"><span style="font-weight: 400;">Identification of SARS-CoV-2 vaccine candidates</span></a>
 
 ## <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.owjpk3ycg2ge"><span style="font-weight: 400;">How to uncover the undetected infections ?</span></a>
-
+***
 ## <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.4cuh94bv7tyw"><span style="font-weight: 400;">How to ensure people who left hospital are not spreading the virus ?</span></a>
 
 ### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.v27rkd5b1rqx"><span style="font-weight: 400;">Create contact tracing app leveraging bluetooth technology and Google/Apple API</span></a>
@@ -99,15 +99,13 @@
 ***
 
 ## <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.phwa537sjt97"><span style="font-weight: 400;">How to find if Covid19 has any connection with weather data ?</span></a>
-
-## <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.l6vfmggouru4"><span style="font-weight: 400;">How to get PPE and Other Supplies from Non-Traditional Suppliers Offering ?</span></a>
-
-## <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.nh669qfz9m3c"><span style="font-weight: 400;">How to keep track of health conditions and travel history through a single app ?</span></a>
-
-## <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.muwtpdt0e6uh"><span style="font-weight: 400;">What’s the Impact of international travel and border control measures ?</span></a>
-
 ***
-
+## <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.l6vfmggouru4"><span style="font-weight: 400;">How to get PPE and Other Supplies from Non-Traditional Suppliers Offering ?</span></a>
+***
+## <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.nh669qfz9m3c"><span style="font-weight: 400;">How to keep track of health conditions and travel history through a single app ?</span></a>
+***
+## <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.muwtpdt0e6uh"><span style="font-weight: 400;">What’s the Impact of international travel and border control measures ?</span></a>
+***
 ## <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.o513kaqatuqf"><span style="font-weight: 400;">What are the best Covid19 Visualizations ?</span></a>
 
 * ### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.7cvo8tr9pl6z"><span style="font-weight: 400;">Ourworld In Data</span></a>
@@ -131,25 +129,19 @@
 * ### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.hvumzdac87k"><span style="font-weight: 400;">Timeline of dramatic spread</span></a>
 
 * ### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.uorburoravdz"><span style="font-weight: 400;">History of Pandemic</span></a>
-
 ***
-
 ## <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.t0lnw89zob3j"><span style="font-weight: 400;">How to build better metadata for  COVID-19 research ?</span></a>
-
-## <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.op1xkttctx4q"><span style="font-weight: 400;">How to detect disinformation ?</span></a>
-
 ***
-
+## <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.op1xkttctx4q"><span style="font-weight: 400;">How to detect disinformation ?</span></a>
+***
 ## <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.68af7xq4zuvq"><span style="font-weight: 400;">How does an Online Virtual Care system work ?</span></a>
-
+***
 ## <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.84ikn9661lb5"><span style="font-weight: 400;">How to collect comprehensive outbreak data across the countries ?</span></a>
-
+***
 ## <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.inl7yfetozet"><span style="font-weight: 400;">How to protect senior living centers from Covid19 outbreak ?</span></a>
 
 * ### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.h2i0ezpvpyqr"><span style="font-weight: 400;">Real-time situation of Long term Care centers</span></a>
-
 ***
-
 ## <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.dtfulbqepwr1"><span style="font-weight: 400;">How can we create a Covid19 ChatBot ?</span></a>
 
 * ### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.57ouhvcgywm2"><span style="font-weight: 400;">Create a ChatBot Covid19 Assistant for Medical Q&amp;A</span></a>
@@ -157,7 +149,7 @@
 * ### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.lajpc59pbx65"><span style="font-weight: 400;">Question-Answering Model using BioSentVec Embedding</span></a>
 
 * ### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.mgp9slgzpi4o"><span style="font-weight: 400;">Launching a virtual agent: https://cloud.google.com/dialogflow/docs/tutorials/covid19-rapid-response</span></a>
-
+***
 ## <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.mj3to546k86z"><span style="font-weight: 400;">How to analyze the Chest XRay to detect Covid19 symptoms?</span></a>
 
 * ### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.kxpxwq9h814i"><span style="font-weight: 400;">Baidu - PaddlePaddle</span></a>
@@ -169,13 +161,13 @@
 * ### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.47uchz9d3w05"><span style="font-weight: 400;">Behold.ai</span></a>
 
 * ### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.979bdg26hh4f"><span style="font-weight: 400;">Detailed Report on hospitals utilizing AI-based Chest Scan Tools</span></a>
-
+***
 ## <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.921b47xj576l"><span style="font-weight: 400;">How to decontaminate and reuse N95 masks &amp; respirators ?</span></a>
-
+***
 ## <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.nztlnvotf6mp"><span style="font-weight: 400;">How can we find Food &amp; Grocery delivery slots ?</span></a>
-
+***
 ## <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.m8iqb9paens4"><span style="font-weight: 400;">How to contribute your CPU cycles to run large scale Covid19 projects ?</span></a>
-
+***
 ## <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.pub1w7acfugj"><span style="font-weight: 400;">How to analyze covid19 medical literature ?</span></a>
 
 * ### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.ozc44c1avuv3"><span style="font-weight: 400;">VESPA</span></a>
@@ -187,7 +179,7 @@
 * ### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.5dnt59o4iglu"><span style="font-weight: 400;">How to perform thematic tagging and find synonyms of Covid19 terms ?</span></a>
 
 * ### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.yj4i4uvgiv8t"><span style="font-weight: 400;">How to join global research consortiums to fight Covid19 ?</span></a>
-
+***
 ## <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.zbx5r5kokndu"><span style="font-weight: 400;">How to analyze the Covid19 Tweets ?</span></a>
 
 * ### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.853q84lntgtk"><span style="font-weight: 400;">Covid19 Tweets Repo</span></a>
@@ -213,9 +205,9 @@
 * ### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.ywgqmvrfpkca"><span style="font-weight: 400;">More NLP Library</span></a>
 
 * ### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.hx9ml2sfu9l0"><span style="font-weight: 400;">Using Twitter to understand public discussion of disease</span></a>
-
+***
 ## <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.6xgykcng18si"><span style="font-weight: 400;">How to grow Covid19 awareness and track Covid19 in your area ?</span></a>
-
+***
 ## <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.ff569oegf5e0"><span style="font-weight: 400;">How to analyze Covid19 symptoms and monitor social distancing ?</span></a>
 
 * ### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.c3m76h8z68qj"><span style="font-weight: 400;">CDC Guidelines for capturing symptoms:</span></a>
@@ -235,9 +227,9 @@
 * ### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.idzc29nf35ll"><span style="font-weight: 400;">SmartCow.AI</span></a>
 
 * ### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.ev2lfeo7jru0"><span style="font-weight: 400;">Edgar</span></a>
-
+***
 ## <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.m0l7dzoqlk13"><span style="font-weight: 400;">How to find out if covd19 is related to air pollution ?</span></a>
-
+***
 ## <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.6pundmwk186b"><span style="font-weight: 400;">How to collect and analyze coughing data ?</span></a>
-
+***
 ## <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.mp2ak9ff8enz"><span style="font-weight: 400;">How to enable emergency network response ?</span></a>
