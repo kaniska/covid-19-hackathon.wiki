@@ -81,7 +81,7 @@
 * ### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.lmw59k9mgwyj"><span style="font-weight: 400;">Possibility of repurposing effective drugs for quick treatments</span></a>
 
 * ### <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.8d3tymyjt98g"><span style="font-weight: 400;">Identification of SARS-CoV-2 vaccine candidates</span></a>
-
+***
 ## <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.owjpk3ycg2ge"><span style="font-weight: 400;">How to uncover the undetected infections ?</span></a>
 ***
 ## <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.4cuh94bv7tyw"><span style="font-weight: 400;">How to ensure people who left hospital are not spreading the virus ?</span></a>
