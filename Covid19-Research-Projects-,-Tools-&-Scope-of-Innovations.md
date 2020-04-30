@@ -98,7 +98,7 @@
 
 ***
 
-## <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.phwa537sjt97"><span style="font-weight: 400;">How to find if Covid19 has any connection with weather data ?</span></a>
+## <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.phwa537sjt97"><span style="font-weight: 400;">Does Covid19 have any correlation with weather data ?</span></a>
 ***
 ## <a href="https://docs.google.com/document/d/1oTfFQZVQg_TEhp0pMihufpDw7ys8Nr9NDvrxsFGfeF0/edit#heading=h.l6vfmggouru4"><span style="font-weight: 400;">How to get PPE and Other Supplies from Non-Traditional Suppliers Offering ?</span></a>
 ***
